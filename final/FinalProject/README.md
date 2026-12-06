@@ -11,7 +11,21 @@ AC - Armor Class
 HP - Health Points
 
 Condition - A status that a character can have that effects game play. All possible conditions are as follows:
-- 
+- Blinded
+- Charmed
+- Deafened
+- Frightened
+- Grappled
+- Incapacitated
+- Invisible
+- Paralyzed
+- Petrified
+- Poisoned
+- Prone
+- Restrained
+- Stunned
+- Unconscious
+- Exhausted
 
 Dice Types - D&D uses 7 different types of dice througout the game. These dice are represented by a "d" followed by the number of sides the dice has. 
 All of the different dice are as follows: 
