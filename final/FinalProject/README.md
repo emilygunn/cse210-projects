@@ -22,6 +22,7 @@ All of the different dice are as follows:
 - d12
 - d20
 - d100
+
 Note: This program allows for "any" type of dice to be rolled, so yes you can roll a d2 or a d500.
 As the game is played, several of the same dice might be rolled at the same time, this is represented by the number of times the dice is rolled followed by the type of dice rolled. For example, rolling four d6s would be represented as 4d6.
 
